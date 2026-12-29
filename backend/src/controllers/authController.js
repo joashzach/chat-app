@@ -51,7 +51,7 @@ exports.signup = async (req, res) => {
       res.status(400).json({ message: "Invalid user data" });
     }
   } catch (err) {
-    console.log("Error in signup controller", err.message);
+    console.log("Error in signup controller: ", err.message);
     res.status(500).json({
       status: "error",
       message: "Internal Server Error",
@@ -87,7 +87,7 @@ exports.login = async (req, res) => {
       },
     });
   } catch (err) {
-    console.log("Error in login controller", err.message);
+    console.log("Error in login controller: ", err.message);
     res.status(500).json({
       status: "error",
       message: "Internal Server Error",
@@ -104,7 +104,7 @@ exports.logout = (req, res) => {
       message: "Logged out successfully",
     });
   } catch (err) {
-    console.log("Error in logout controller");
+    console.log("Error in logout controller: ", err.message);
     res.status(500).json({
       status: "fail",
       message: "Internal Server Error",
@@ -139,7 +139,7 @@ exports.updateProfile = async (req, res) => {
       },
     });
   } catch (err) {
-    console.log("Error in updatepProfile controller", err.message);
+    console.log("Error in updatepProfile controller: ", err.message);
     res.status(500).json({
       status: "fail",
       message: "Internal Server Error",
@@ -157,7 +157,7 @@ exports.checkAuth = async (req, res) => {
       }
     })
   } catch (err) {
-    console.log("Error in checkAuth controller");
+    console.log("Error in checkAuth controller: ", err.message);
     res.status(500).json({
       status: "error",
       message: "Internal Server Error"

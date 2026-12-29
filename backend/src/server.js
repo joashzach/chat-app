@@ -1,8 +1,7 @@
 const dotenv = require("dotenv");
+dotenv.config({ path: "./src/.env", quiet: true });
 
-dotenv.config({ path: "./src/.env" });
-
-const app = require('./app.js')
+const app = require("./app.js");
 const connectDB = require("./lib/db.js");
 
 connectDB();
